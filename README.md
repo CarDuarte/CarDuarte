@@ -24,7 +24,7 @@ I'm a backend/full-stack engineer with 5+ years building APIs, cloud integration
 ### 🛠️ Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,nodejs,nestjs,fastapi,react,nextjs,azure,linux,github,githubactions&theme=dark" alt="stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,py,nodejs,fastapi,react,nextjs,azure,linux,github,githubactions&theme=dark" alt="stack"/>
 </p>
 
 **Security-relevant:** API Security · AuthN/AuthZ · Input Validation · Secure Coding · SonarQube (SAST) · CI/CD Hardening · SSL/TLS Monitoring · Access Control
