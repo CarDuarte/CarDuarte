@@ -40,11 +40,6 @@ I'm a backend/full-stack engineer with 5+ years building APIs, cloud integration
 
 ---
 
-📊 GitHub Stats
-<p align="center"> <img height="165" src="https://github-stats-extended.vercel.app/api?username=CarDuarte&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=d97706&icon_color=0d9488"/> <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CarDuarte&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=d97706"/> </p>
-
----
-
 ### 📫 Let's Connect
 
 <p align="left">
